@@ -16,6 +16,7 @@ sudo usermod -aG kvm $USER
 sudo systemctl enable --now libvirtd
 ### Verify installation
 virsh list --all
+
 <img width="345" height="85" alt="Screenshot 2026-09-05 at 9 55 53 AM" src="https://github.com/user-attachments/assets/ef57aaa5-37a0-4d31-8068-1fe5025d75da" />
 
 ### Verification Commands:
