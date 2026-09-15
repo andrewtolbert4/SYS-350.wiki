@@ -221,19 +221,25 @@ https://github.com/andrewtolbert4/SYS-350/blob/main/libvirt/main-libvirt.tf
 terraform init
 
 ### Preview what Terraform will create (use YOUR student name)
-terraform plan -var="student_name=jsmith"
+terraform plan -var="student_name=atolbert"
 
 ### Create the resources (type "yes" when prompted)
-terraform apply -var="student_name=jsmith"
+terraform apply -var="student_name=atolbert"
 
 ### Verify the VM is running (notice YOUR student name prefix)
 virsh list --all
 
+<img width="468" height="70" alt="Screenshot 2026-09-11 090832" src="https://github.com/user-attachments/assets/0752d023-4ac6-4422-88b8-93c3bb4d883f" />
+
 ### Verify the network exists
 virsh net-list --all
 
+<img width="464" height="65" alt="Screenshot 2026-09-11 090943" src="https://github.com/user-attachments/assets/5614d626-659b-46c3-aaf1-66ad62a43628" />
+
 ### Tear down all resources when done
-terraform destroy -var="student_name=jsmith"
+terraform destroy -var="student_name=atolbert"
+
+<img width="674" height="243" alt="Screenshot 2026-09-11 091249" src="https://github.com/user-attachments/assets/ad82078f-438a-43f0-a02e-51c60a4ab879" />
 
 ## Version Control with Git
 ### Initialize a Git repo for your Terraform project
@@ -268,9 +274,11 @@ terraform apply -auto-approve
 ### Destroy with auto-approve
 terraform destroy -auto-approve
 
+What I enjoyed: I enjoyed the introduction and ease of using Terraform, as I felt it was much easier to create.
+
+What I struggled with: I struggled with downloading Terraform, placing main.tf and main-libvirt.tf in separate directories, and removing the network bridge completely.
 
 
-<img width="468" height="70" alt="Screenshot 2026-09-11 090832" src="https://github.com/user-attachments/assets/0752d023-4ac6-4422-88b8-93c3bb4d883f" />
-<img width="464" height="65" alt="Screenshot 2026-09-11 090943" src="https://github.com/user-attachments/assets/5614d626-659b-46c3-aaf1-66ad62a43628" />
-<img width="674" height="243" alt="Screenshot 2026-09-11 091249" src="https://github.com/user-attachments/assets/ad82078f-438a-43f0-a02e-51c60a4ab879" />
+
+
 
