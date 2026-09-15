@@ -1,6 +1,6 @@
 # Intro to Terraform
 
-'## Docker Cleanup
+## Docker Cleanup
 ### Stop all running containers
 docker stop $(docker ps -q)
 
@@ -192,12 +192,84 @@ terraform show
 terraform state list
 
 
+## Main.tf Configuration
+https://github.com/andrewtolbert4/SYS-350/blob/main/main.tf
 
-## Undefine all VMs and remove their UEFI firmware files'
+## Commencing Terraform (Docker)
+
+### Initialize the working directory (downloads the Docker provider)
+terraform init
+
+### Preview what Terraform will create (use YOUR student name)
+terraform plan -var="student_name=atolbert"
+
+### Create the resources (type "yes" when prompted)
+terraform apply -var="student_name=atolbert" -var="host_port=8081"
+
+### Verify the container is running (notice YOUR student name prefix)
+docker ps
+
+### Tear down all resources when done
+terraform destroy -var="student_name=atolbert"
+
+## Main-Libvirt Configuration
+https://github.com/andrewtolbert4/SYS-350/blob/main/libvirt/main-libvirt.tf
+
+## Commencing Terraform (Libvirt)
+
+### Initialize the working directory (downloads the libvirt provider)
+terraform init
+
+### Preview what Terraform will create (use YOUR student name)
+terraform plan -var="student_name=jsmith"
+
+### Create the resources (type "yes" when prompted)
+terraform apply -var="student_name=jsmith"
+
+### Verify the VM is running (notice YOUR student name prefix)
+virsh list --all
+
+### Verify the network exists
+virsh net-list --all
+
+### Tear down all resources when done
+terraform destroy -var="student_name=jsmith"
+
+## Version Control with Git
+### Initialize a Git repo for your Terraform project
+git init
+git add *.tf .gitignore
+git commit -m "Initial Terraform configuration"
+
+### After making changes
+terraform fmt          # Format the code
+terraform validate     # Check for errors
+git add *.tf
+git commit -m "Add Docker network and volume"
+
+### Push to a remote (VM #3 as your backup)
+git remote add origin user@vm3:/srv/git/terraform-infra.git
+git push -u origin main
+
+## Terraform Commands for Code Quality
+
+### Format all .tf files consistently
+terraform fmt
+
+### Validate configuration syntax
+terraform validate
+
+### Show the execution plan (always run before apply)
+terraform plan
+
+### Apply with auto-approve (skip confirmation prompt)
+terraform apply -auto-approve
+
+### Destroy with auto-approve
+terraform destroy -auto-approve
 
 
-<img width="772" height="166" alt="Screenshot 2026-09-09 091756" src="https://github.com/user-attachments/assets/322131c5-9b46-4f86-b540-64e1ed92f4df" />
-<img width="438" height="75" alt="Screenshot 2026-09-09 095029" src="https://github.com/user-attachments/assets/47aca92c-2e24-4ba4-955c-c5daace10d1c" />
+
 <img width="468" height="70" alt="Screenshot 2026-09-11 090832" src="https://github.com/user-attachments/assets/0752d023-4ac6-4422-88b8-93c3bb4d883f" />
 <img width="464" height="65" alt="Screenshot 2026-09-11 090943" src="https://github.com/user-attachments/assets/5614d626-659b-46c3-aaf1-66ad62a43628" />
 <img width="674" height="243" alt="Screenshot 2026-09-11 091249" src="https://github.com/user-attachments/assets/ad82078f-438a-43f0-a02e-51c60a4ab879" />
