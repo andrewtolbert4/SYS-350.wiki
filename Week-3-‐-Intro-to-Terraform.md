@@ -1,6 +1,6 @@
 # Intro to Terraform
 
-## Docker Cleanup
+'## Docker Cleanup
 ### Stop all running containers
 docker stop $(docker ps -q)
 
@@ -128,15 +128,14 @@ brctl show
 echo "=== Disk Images ==="
 ls /var/lib/libvirt/images/
 
+### libvirtd should still be running (Module 2 needs it)
+echo "=== libvirtd Status ==="
+systemctl is-active libvirtd
 
 ## Deletion/Verification Screenshots
 <img width="772" height="166" alt="Screenshot 2026-09-09 091756" src="https://github.com/user-attachments/assets/322131c5-9b46-4f86-b540-64e1ed92f4df" />
 <img width="438" height="75" alt="Screenshot 2026-09-09 095029" src="https://github.com/user-attachments/assets/47aca92c-2e24-4ba4-955c-c5daace10d1c" />
 
-
-### libvirtd should still be running (Module 2 needs it)
-echo "=== libvirtd Status ==="
-systemctl is-active libvirtd
 
 ## Student Variable
 
@@ -194,7 +193,7 @@ terraform state list
 
 
 
-## Undefine all VMs and remove their UEFI firmware files
+## Undefine all VMs and remove their UEFI firmware files'
 
 
 <img width="772" height="166" alt="Screenshot 2026-09-09 091756" src="https://github.com/user-attachments/assets/322131c5-9b46-4f86-b540-64e1ed92f4df" />
