@@ -1,0 +1,26 @@
+# Week 6 - 7 Assignments
+
+## Main.tf Link : 
+https://github.com/andrewtolbert4/SYS-350/blob/main/enterprise-build/main.tf
+
+<img width="729" height="48" alt="Screenshot 2026-10-07 at 12 18 18 PM" src="https://github.com/user-attachments/assets/a9b06517-585d-4c03-8b43-37d93c202f82" />
+
+
+<img width="469" height="66" alt="Screenshot 2026-10-07 at 12 20 02 PM" src="https://github.com/user-attachments/assets/d688f77e-d877-48aa-b8d5-3f8f49fbdcc5" />
+
+### Healthy Containers Up and Running
+<img width="939" height="222" alt="Screenshot 2026-10-07 at 12 25 04 PM" src="https://github.com/user-attachments/assets/59b8040b-bdb7-40f4-a120-278a9a6ae349" />
+
+### Internal and Web Net IPs
+<img width="866" height="34" alt="Screenshot 2026-10-07 at 12 35 01 PM" src="https://github.com/user-attachments/assets/d47a3a13-4964-4faa-8ac1-761f7f21fa9e" />
+
+### Blocked
+<img width="917" height="52" alt="Screenshot 2026-10-07 at 12 37 31 PM" src="https://github.com/user-attachments/assets/769eafec-f6ec-47de-b97f-09b02591633f" />
+<img width="923" height="79" alt="Screenshot 2026-10-07 at 12 38 02 PM" src="https://github.com/user-attachments/assets/75f9939c-9f93-4ae4-8b9a-ab6c08e54890" />
+
+### Works
+<img width="918" height="51" alt="Screenshot 2026-10-07 at 12 38 26 PM" src="https://github.com/user-attachments/assets/5eac2a70-29e6-4748-92e9-5a65745e5d76" />
+
+### Excalidraw Destroy
+<img width="623" height="70" alt="Screenshot 2026-10-07 at 12 43 04 PM" src="https://github.com/user-attachments/assets/69f624db-1e29-417f-83c8-ca13336a97cf" />
+<img width="941" height="186" alt="Screenshot 2026-10-07 at 12 43 47 PM" src="https://github.com/user-attachments/assets/90e5b3b6-7247-4dcf-8bf0-229ae19190c2" />
