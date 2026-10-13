@@ -25,3 +25,9 @@ https://github.com/andrewtolbert4/SYS-350/blob/main/enterprise-build/main.tf
 ### Excalidraw Destroy
 <img width="623" height="70" alt="Screenshot 2026-10-07 at 12 43 04 PM" src="https://github.com/user-attachments/assets/69f624db-1e29-417f-83c8-ca13336a97cf" />
 <img width="941" height="186" alt="Screenshot 2026-10-07 at 12 43 47 PM" src="https://github.com/user-attachments/assets/90e5b3b6-7247-4dcf-8bf0-229ae19190c2" />
+
+### All VMs Running
+<img width="488" height="147" alt="Screenshot 2026-10-12 at 8 56 05 PM" src="https://github.com/user-attachments/assets/fc1f9005-0fd4-4d74-950c-244013cd7a9a" />
+### Network Active
+<img width="513" height="99" alt="Screenshot 2026-10-12 at 8 56 47 PM" src="https://github.com/user-attachments/assets/6f81911d-baab-4ec8-914e-c52ff3a693b8" />
+### IPs
