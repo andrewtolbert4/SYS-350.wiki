@@ -1,4 +1,4 @@
-# Week 6 - 7 Assignments
+# Week 6 - 8 Assignments
 
 ## Full Updated Main.tf Link : 
 https://github.com/andrewtolbert4/SYS-350/blob/main/enterprise-build/main.tf
