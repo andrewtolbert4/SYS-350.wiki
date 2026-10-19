@@ -30,4 +30,7 @@ https://github.com/andrewtolbert4/SYS-350/blob/main/enterprise-build/main.tf
 <img width="488" height="147" alt="Screenshot 2026-10-12 at 8 56 05 PM" src="https://github.com/user-attachments/assets/fc1f9005-0fd4-4d74-950c-244013cd7a9a" />
 ### Network Active
 <img width="513" height="99" alt="Screenshot 2026-10-12 at 8 56 47 PM" src="https://github.com/user-attachments/assets/6f81911d-baab-4ec8-914e-c52ff3a693b8" />
-### IPs
+### IPs Lease Table showing both Ubuntu and Windows
+<img width="1283" height="104" alt="Screenshot 2026-10-19 at 10 32 37 AM" src="https://github.com/user-attachments/assets/06d2b121-50c1-476d-97b5-8d1477c23c13" />
+### Ubuntu Server ssh and failed icmp
+<img width="664" height="697" alt="Screenshot 2026-10-19 at 10 39 32 AM" src="https://github.com/user-attachments/assets/3c9e6306-44d1-49da-b063-712e3f7293a1" />
