@@ -32,5 +32,20 @@ https://github.com/andrewtolbert4/SYS-350/blob/main/enterprise-build/main.tf
 <img width="513" height="99" alt="Screenshot 2026-10-12 at 8 56 47 PM" src="https://github.com/user-attachments/assets/6f81911d-baab-4ec8-914e-c52ff3a693b8" />
 ### IPs Lease Table showing both Ubuntu and Windows
 <img width="1283" height="104" alt="Screenshot 2026-10-19 at 10 32 37 AM" src="https://github.com/user-attachments/assets/06d2b121-50c1-476d-97b5-8d1477c23c13" />
+
 ### Ubuntu Server ssh and failed icmp
 <img width="664" height="697" alt="Screenshot 2026-10-19 at 10 39 32 AM" src="https://github.com/user-attachments/assets/3c9e6306-44d1-49da-b063-712e3f7293a1" />
+
+### Windows 11 VM Access (VNC)
+<img width="904" height="663" alt="Screenshot 2026-10-19 at 11 38 09 AM" src="https://github.com/user-attachments/assets/946b8060-dfc7-44a5-ac79-151723c17486" />
+
+### Windows 11 Server (VNC)
+<img width="1034" height="562" alt="Screenshot 2026-10-19 at 11 44 03 AM" src="https://github.com/user-attachments/assets/5233fb99-d6a0-4e5d-93c3-eec7cbe26a1f" />
+
+###Successful ICMP from Ubuntu to Windows VM and Server
+<img width="606" height="369" alt="Screenshot 2026-10-19 at 11 45 04 AM" src="https://github.com/user-attachments/assets/6e263dad-cbb0-4e3c-a22b-43c7a3be8b8d" />
+
+### RDP to Windows Server and Windows 11
+<img width="979" height="644" alt="Screenshot 2026-10-19 at 11 52 03 AM" src="https://github.com/user-attachments/assets/db9ad286-6cec-44d7-b0c5-71df08abca88" />
+
+
