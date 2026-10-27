@@ -38,10 +38,10 @@
 ### SSH Login
 <img width="731" height="332" alt="Screenshot 2026-10-27 at 12 22 51 PM" src="https://github.com/user-attachments/assets/672f077c-1013-4774-bbe4-02a750297efa" />
 
-###
+### Available
 <img width="512" height="175" alt="Screenshot 2026-10-27 at 12 29 28 PM" src="https://github.com/user-attachments/assets/4a95ece4-67ad-4f14-86e5-ce2ce762745f" />
 
-### 
+### PSQL
 <img width="974" height="316" alt="Screenshot 2026-10-27 at 12 34 35 PM" src="https://github.com/user-attachments/assets/20c870cc-353c-4d6d-b28e-f89d382d6f75" />
 
 ### PHP Ready
