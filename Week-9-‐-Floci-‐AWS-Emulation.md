@@ -1,5 +1,7 @@
 # Week 9 - Floci - AWS Emulation
 
+## Tree : https://github.com/andrewtolbert4/SYS-350/tree/main/module-8-floci
+
 ### Successful Floci Installation
 <img width="969" height="248" alt="Screenshot 2026-10-27 at 11 27 46 AM" src="https://github.com/user-attachments/assets/032b804d-4105-4cde-a8e2-06c410e693b9" />
 
