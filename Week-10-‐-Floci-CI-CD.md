@@ -1,5 +1,7 @@
 # Week 10 - Floci CI/CD
 
+## ACTIONS - https://github.com/andrewtolbert4/SYS-350/actions
+
 ### Baseline Green CI Run
 <img width="916" height="148" alt="Screenshot 2026-11-03 at 10 54 51 AM" src="https://github.com/user-attachments/assets/93d2d13f-a4c6-4ac9-9b77-7e983fbc7b33" />
 
