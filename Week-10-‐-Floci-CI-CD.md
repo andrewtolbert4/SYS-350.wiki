@@ -23,3 +23,6 @@
 
 ### Destroy Green Run
 <img width="1205" height="846" alt="Screenshot 2026-11-03 at 11 41 53 AM" src="https://github.com/user-attachments/assets/16546cc1-f169-43b7-8336-368e3adb3230" />
+
+## REFLECTION
+This lab went pretty well and I didn't really have any major issues with it. The one issue I faced was an issue with the bucket destroy failing. After some research I had figured out that I had to add force_destroy = true to clear the error and have everything run smoothly. Overall a fun lab and I enjoyed doing more in github.
