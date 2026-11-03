@@ -8,6 +8,7 @@
 ### Breaking Format Red Error 
 <img width="893" height="125" alt="Screenshot 2026-11-03 at 11 10 14 AM" src="https://github.com/user-attachments/assets/e4a11664-2229-4a33-a21e-bb0c41b8e1ec" />
 <img width="882" height="222" alt="Screenshot 2026-11-03 at 11 11 31 AM" src="https://github.com/user-attachments/assets/350684df-b74c-47c5-90ff-593d22292188" />
+<img width="913" height="136" alt="Screenshot 2026-11-03 at 11 56 40 AM" src="https://github.com/user-attachments/assets/c216f1b9-2b90-47ae-94f9-7a93f9221fa0" />
 
 ### Breaking Validation Red Error
 <img width="751" height="78" alt="Screenshot 2026-11-03 at 11 13 33 AM" src="https://github.com/user-attachments/assets/987cff3c-6931-4573-b143-775e2f9a6d05" />
