@@ -6,7 +6,7 @@ https://github.com/andrewtolbert4/sys350-cicd-enterprise/tree/cicd-enterprise
 https://github.com/andrewtolbert4/sys350-cicd-enterprise/actions/runs/42703382782
 ## Sabotage Run
 https://github.com/andrewtolbert4/sys350-cicd-enterprise/actions/runs/42912271624
-## Final Green Approval
+## Final Green Approval ( Ran into some issues with some things but wanted to submit this. I think my issue was not having github pro. )
 https://github.com/andrewtolbert4/sys350-cicd-enterprise/actions/runs/42924487217
 ## Sabotage Reflection
 
