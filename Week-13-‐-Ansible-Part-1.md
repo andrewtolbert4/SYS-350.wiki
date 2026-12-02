@@ -1,6 +1,13 @@
 # Week 13 - Ansible Part 1
 
+## Terraform Apply
+<img width="650" height="366" alt="Screenshot 2026-12-01 at 9 24 10 PM" src="https://github.com/user-attachments/assets/af9a063c-1e3a-4ced-ab82-90132826b4ae" />
+
+
 ## DC Login and .gitignore
+<img width="507" height="180" alt="Screenshot 2026-12-01 at 9 21 56 PM" src="https://github.com/user-attachments/assets/6db70aac-4df0-478f-a425-527d21d89631" />
+<img width="643" height="95" alt="Screenshot 2026-12-01 at 9 22 35 PM" src="https://github.com/user-attachments/assets/8706c9a6-deb7-433a-95af-2b4f1ffd1c31" />
+
 
 ## Enabling PSRemoting on the DC
 <img width="649" height="92" alt="Screenshot 2026-12-01 at 8 48 53 PM" src="https://github.com/user-attachments/assets/394e3d3a-5bb8-47cf-a1fa-5cc5c1bd9aaf" />
@@ -17,3 +24,6 @@
 ## 
 <img width="694" height="186" alt="Screenshot 2026-12-01 at 9 09 19 PM" src="https://github.com/user-attachments/assets/1675eb5b-36a4-4c3a-9dd5-e6fda4fa594b" />
 <img width="846" height="427" alt="Screenshot 2026-12-01 at 9 12 46 PM" src="https://github.com/user-attachments/assets/463f819d-c80a-4d8c-899e-139db8098c20" />
+
+## Final State
+<img width="641" height="231" alt="Screenshot 2026-12-01 at 9 25 58 PM" src="https://github.com/user-attachments/assets/bb717329-0967-4d2f-b59a-566fea86e5a9" />
