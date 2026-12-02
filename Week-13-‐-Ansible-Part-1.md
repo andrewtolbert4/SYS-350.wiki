@@ -1,8 +1,7 @@
 # Week 13 - Ansible Part 1
 
 ## Repo Link
-[
-](https://github.com/andrewtolbert4/sys350-ansible-windows)
+[REPO](https://github.com/andrewtolbert4/sys350-ansible-windows)
 ## Terraform Apply
 <img width="650" height="366" alt="Screenshot 2026-12-01 at 9 24 10 PM" src="https://github.com/user-attachments/assets/af9a063c-1e3a-4ced-ab82-90132826b4ae" />
 
